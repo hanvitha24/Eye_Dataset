@@ -1,0 +1,76 @@
+ParticipantID,Responses,TotalScore,Severity
+p1,"[3, 2, 3, 0, 0, 1, 2, 0, 1]",12,Moderate depression
+p2,"[1, 2, 1, 1, 3, 0, 1, 0, 3]",12,Moderate depression
+p3,"[1, 2, 1, 1, 2, 3, 2, 2, 3]",17,Moderately severe depression
+p4,"[0, 2, 2, 3, 2, 3, 0, 0, 0]",12,Moderate depression
+p5,"[1, 1, 0, 0, 0, 0, 0, 1, 2]",5,Mild depression
+p6,"[0, 2, 2, 0, 0, 3, 3, 1, 1]",12,Moderate depression
+p7,"[2, 2, 2, 2, 0, 2, 0, 0, 0]",10,Moderate depression
+p8,"[1, 1, 0, 0, 0, 0, 0, 0, 0]",2,Minimal depression
+p9,"[0, 2, 0, 2, 0, 0, 0, 0, 0]",4,Minimal depression
+p11,"[0, 0, 0, 0, 0, 0, 0, 0, 0]",0,Minimal depression
+p12,"[1, 3, 1, 3, 1, 1, 1, 1, 1]",13,Moderate depression
+p13,"[2, 0, 2, 0, 2, 1, 3, 0, 0]",10,Moderate depression
+p14,"[1, 2, 3, 1, 1, 2, 1, 2, 0]",13,Moderate depression
+p15,"[2, 0, 1, 3, 1, 1, 1, 2, 1]",12,Moderate depression
+p16,"[1, 1, 1, 2, 0, 0, 3, 2, 1]",11,Moderate depression
+p17,"[0, 1, 1, 1, 1, 0, 0, 0, 0]",4,Minimal depression
+p18,"[0, 0, 0, 0, 0, 0, 0, 0, 0]",0,Minimal depression
+p19,"[0, 0, 1, 2, 0, 1, 0, 1, 3]",8,Mild depression
+p19,"[1, 0, 1, 1, 1, 1, 2, 1, 1]",9,Mild depression
+p19,"[1, 2, 2, 2, 1, 1, 0, 0, 1]",10,Moderate depression
+p20,"[1, 0, 2, 1, 2, 1, 1, 1, 1]",10,Moderate depression
+p21,"[0, 2, 1, 1, 2, 2, 1, 1, 1]",11,Moderate depression
+p22,"[0, 1, 3, 2, 3, 1, 3, 3, 2]",18,Moderately severe depression
+p23,"[0, 1, 1, 1, 1, 1, 1, 1, 2]",9,Mild depression
+p24,"[1, 1, 2, 2, 1, 2, 2, 2, 2]",15,Moderately severe depression
+p25,"[1, 1, 2, 0, 2, 1, 2, 3, 1]",13,Moderate depression
+p26,"[1, 2, 3, 1, 0, 1, 2, 2, 1]",13,Moderate depression
+p27,"[1, 2, 3, 1, 1, 0, 2, 3, 1]",14,Moderate depression
+p28,"[1, 0, 2, 3, 3, 1, 2, 0, 3]",15,Moderately severe depression
+p29,"[0, 1, 2, 2, 2, 1, 3, 2, 2]",15,Moderately severe depression
+p30,"[0, 3, 2, 3, 0, 3, 3, 2, 1]",17,Moderately severe depression
+p31,"[1, 1, 1, 1, 1, 2, 2, 1, 1]",11,Moderate depression
+p32,"[1, 1, 1, 1, 1, 1, 1, 1, 1]",9,Mild depression
+p33,"[3, 1, 2, 3, 1, 2, 2, 2, 2]",18,Moderately severe depression
+p34,"[1, 1, 2, 2, 2, 2, 2, 2, 2]",16,Moderately severe depression
+p35,"[1, 2, 2, 2, 2, 2, 2, 2, 2]",17,Moderately severe depression
+p36,"[1, 2, 2, 3, 2, 2, 2, 2, 2]",18,Moderately severe depression
+p37.3,"[1, 2, 0, 2, 2, 3, 1, 1, 1]",13,Moderate depression
+p38,"[1, 1, 1, 1, 1, 1, 1, 1, 1]",9,Mild depression
+p39,"[1, 2, 1, 2, 1, 2, 1, 2, 1]",13,Moderate depression
+p40,"[1, 1, 0, 1, 0, 1, 2, 2, 2]",10,Moderate depression
+p41,"[1, 1, 1, 1, 2, 1, 2, 1, 2]",12,Moderate depression
+p42,"[2, 0, 0, 1, 1, 0, 1, 0, 0]",5,Mild depression
+p43,"[2, 1, 2, 1, 0, 2, 1, 0, 3]",12,Moderate depression
+p44,"[1, 2, 1, 2, 0, 2, 0, 1, 2]",11,Moderate depression
+p45,"[0, 0, 1, 2, 0, 0, 0, 0, 0]",3,Minimal depression
+p46,"[3, 3, 3, 3, 0, 0, 0, 0, 0]",12,Moderate depression
+p47,"[0, 3, 3, 3, 0, 0, 0, 0, 0]",9,Mild depression
+p48,"[0, 0, 3, 1, 1, 0, 2, 0, 0]",7,Mild depression
+p49,"[0, 1, 0, 0, 1, 0, 0, 1, 2]",5,Mild depression
+p50,"[0, 0, 1, 1, 2, 2, 0, 0, 2]",8,Mild depression
+p51,"[2, 1, 2, 2, 0, 3, 2, 3, 3]",18,Moderately severe depression
+p52,"[1, 2, 3, 1, 2, 3, 3, 0, 2]",17,Moderately severe depression
+p53,"[2, 1, 2, 0, 0, 0, 1, 0, 1]",7,Mild depression
+p54,"[1, 0, 0, 0, 0, 1, 1, 1, 0]",4,Minimal depression
+p55,"[1, 1, 0, 1, 0, 0, 1, 2, 1]",7,Mild depression
+p56,"[3, 1, 0, 1, 0, 0, 1, 1, 0]",7,Mild depression
+p57,"[1, 2, 2, 1, 2, 1, 3, 2, 2]",16,Moderately severe depression
+p58,"[0, 1, 1, 1, 0, 1, 2, 2, 1]",9,Mild depression
+p59,"[1, 2, 1, 2, 1, 2, 1, 0, 1]",11,Moderate depression
+p60,"[2, 0, 0, 0, 0, 0, 0, 0, 0]",2,Minimal depression
+p61,"[1, 0, 1, 1, 0, 0, 1, 0, 0]",4,Minimal depression
+p62,"[1, 2, 0, 2, 0, 2, 1, 2, 1]",11,Moderate depression
+p63,"[1, 1, 3, 1, 1, 1, 1, 0, 1]",10,Moderate depression
+p64,"[1, 0, 1, 1, 1, 1, 2, 1, 0]",8,Mild depression
+p65,"[0, 1, 0, 1, 0, 0, 0, 1, 0]",3,Minimal depression
+p66,"[1, 2, 1, 1, 1, 1, 1, 1, 1]",10,Moderate depression
+p66,"[0, 3, 1, 1, 2, 0, 1, 3, 3]",14,Moderate depression
+p66,"[2, 3, 2, 1, 2, 3, 2, 3, 3]",21,Severe depression
+p67,"[3, 3, 3, 3, 3, 2, 0, 0, 1]",18,Moderately severe depression
+p69,"[3, 2, 3, 2, 3, 2, 3, 2, 3]",23,Severe depression
+p70,"[0, 3, 1, 3, 3, 3, 3, 3, 3]",22,Severe depression
+p71,"[3, 1, 3, 2, 3, 0, 3, 3, 3]",21,Severe depression
+p72,"[3, 2, 3, 1, 3, 1, 3, 2, 3]",21,Severe depression
+p74,"[0, 1, 2, 3, 0, 1, 2, 3, 0]",12,Moderate depression
